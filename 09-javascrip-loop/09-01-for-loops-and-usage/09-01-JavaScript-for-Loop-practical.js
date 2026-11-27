@@ -1,5 +1,5 @@
 // ============================================================================
-// JavaScript for Loop Interview Bank — Basic → Medium → Advanced
+// JavaScript for Loop — Basic → Medium → Advanced
 // ============================================================================
 //
 // Rules of the game (for all tasks):
@@ -270,7 +270,3 @@ for (let number = 2; number <= 12; number++) {
 
     console.log("------------------");
 }
-
-// ============================================================================
-// END OF JAVASCRIPT FOR LOOP INTERVIEW BANK
-// ============================================================================
